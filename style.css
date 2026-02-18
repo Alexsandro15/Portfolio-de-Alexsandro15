@@ -1,0 +1,288 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Trocchi", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+header{
+    width: 100%;
+    background-color:#092b7b;
+    color: white;
+    text-align: center;
+    padding: 1%;
+    border-bottom: 5px solid #2757f5;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+html {
+    scroll-behavior: smooth;
+}
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+ul{
+    list-style: none;
+}
+header a{
+    text-decoration: none;
+    color: white;
+}
+header h1{
+    font-size: 2.4rem;
+}
+h1, h2{
+    font-family: 'Arial', sans-serif;
+    margin: 30px;
+}
+.links li {
+    display: inline-block;
+    font-size: 1.2rem;
+    margin: 20px;
+}
+.links li a:hover{
+    color: #4873ff;
+    transition: 0.3s;
+}
+body {
+    padding-top: 170px; 
+}
+main{
+    padding: 2%;
+    text-align: center;
+}
+main h2{
+    font-size: 2rem;
+}
+#section-habilidades-tecnologias, #section-projetos-cards, #section-contato {
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+#section-habilidades-tecnologias > li{
+    font-size: 1rem;
+    margin: 20px 7px;
+    border: 1px solid #092b7b;
+    padding: 10px;
+    border-radius: 10px;
+}
+#section-habilidades-tecnologias > li:hover{
+    background-color:#092b7b;
+    color: white;
+    transition: 0.3s;
+    cursor: pointer;
+    -webkit-box-shadow: 3px 3px 12px 1px rgba(0,0,0,0.7); 
+    box-shadow: 3px 3px 12px 1px rgba(0,0,0,0.7);
+}
+#section-habilidades{
+    margin: 70px auto;
+    font-size: 1.5rem;
+    scroll-margin-top: 320px;
+    border-bottom: 5px solid #2757f5;
+}
+.typing {
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 5px solid black;
+  display: inline-block;
+  position: relative;
+  animation: mark 0.5s step-end infinite, escrever 1s steps(10, end);
+}
+@keyframes mark{
+    50% {
+        border-right-color: transparent;
+    }
+}
+@keyframes escrever{
+    0%{
+        width: 0ch;
+    }
+    100%{
+        width: 10ch;
+    }
+}
+#section-projetos{
+    margin: 70px auto;
+    scroll-margin-top: 250px;
+    border-bottom: 5px solid #2757f5;
+}
+.card{
+    transition: transform 0.3s ease;
+    max-width: 300px;
+    min-height: 300px;
+    border: 1px solid #092b7b;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 1%;
+    -webkit-box-shadow: 3px 3px 12px 1px rgba(0,0,0,0.7); 
+    box-shadow: 3px 3px 12px 1px rgba(0,0,0,0.7);
+}
+.card:hover, #section-habilidades-tecnologias > li:hover{
+    transform: scale(1.1);
+}
+.card a{
+    transition: transform 0.3s ease;
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    margin: 10px 0;
+    border: 1px solid #092b7b;
+    border-radius: 10px;
+    padding: 10px;
+}
+.card a:hover{
+    color: white;
+    transition: 0.5s;
+    background-color: #092b7b;
+}
+.card h2{
+    font-size: 1.5rem;
+}
+#section-contato{
+    margin: 70px auto;
+    scroll-margin-top: 250px;
+}
+#section-contato h2 {
+    width: 100%;
+    text-align: center;
+}
+
+#section-contato form {
+    width: 60%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    padding: 4%;
+    border-radius: 20px;
+    box-shadow: 3px 3px 18px 1px rgba(0,0,0,0.5);
+    background-color: rgba(179, 179, 179, 0.1);
+}
+
+#section-contato form label {
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+}
+form{
+    text-align: left;
+}
+.form-input {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #2d3436;
+    outline: none;
+} 
+.form-input:focus {
+    outline: none;
+    border-color: #0abde3;
+}
+
+#section-contato form button {
+    padding: 10px;
+    border-radius: 10px;
+    background: #0abde3;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.5s all;
+}
+
+#section-contato form button:hover {
+    background: #0fa1c2;
+}
+footer{
+    width: 100%;
+    background-color:#092b7b;
+    color: white;
+    text-align: center;
+    padding: 2%;
+    border-top: 5px solid #2757f5;
+}
+footer a{
+    text-decoration: none;
+    color: white;
+}
+footer > p > a:hover{
+    color: #2757f5;
+    transition: 0.5s;
+}
+@media (max-width: 470px) {
+  #section-projetos, #section-contato{
+    margin-top: 180px;
+    scroll-margin-top: 270px;
+  }
+  #section-habilidades{
+    scroll-margin-top: 370px;
+    margin-top: 250px;
+  }
+  .card{
+    min-height: 340px;
+  }
+  .container {
+    width: 100%;
+    margin: 0 auto;
+}
+footer{
+    padding: 4%;
+}
+}
+@media (min-width: 2560px) {
+    .card{
+       max-width: 440px;
+       min-height: 640px;
+       margin: 40px 20px;
+    }
+    header h1{
+        font-size: 4rem;
+    }
+    h2{
+    font-family: 'Arial', sans-serif;
+    margin: 70px;
+    font-size: 3rem;
+}
+.card h2, main h2{
+    font-size: 2.5rem;
+}
+#section-habilidades-tecnologias > li{
+    font-size: 2rem;
+    margin: 20px 7px;
+    border: 1px solid #092b7b;
+    padding: 1%;
+    border-radius: 10px;
+}
+#section-habillidades > h2{
+    margin: 300px;
+}
+header a, main, footer a, footer p, #section-contato form label{
+    font-size: 2rem;
+}
+.form-input{
+    padding: 3%;
+    font-size: 2rem;
+}
+.card:hover, #section-habilidades-tecnologias > li:hover{
+    transform: scale(1.05);
+}
+#section-contato form{
+    padding: 40px;
+    border-radius: 10px;
+    border: 1px solid #2d3436;
+    outline: none;
+}
+#section-contato form button {
+    padding: 15px;
+    border-radius: 10px;
+    background: #0abde3;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.5s all;
+    font-size: 2rem;
+}
+}

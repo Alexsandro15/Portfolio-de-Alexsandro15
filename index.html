@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifolio de Alexsandro da Silva Barros</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Trocchi&display=swap');
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Alexsandro da Silva Barros</h1>
+        <nav>
+            <ul class="links">
+                <li><a href="#section-habilidades">Habilidades</a></li>
+                <li><a href="#section-projetos">Projetos</a></li>
+                <li><a href="#section-contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container">
+        <section id="section-habilidades">
+            <h2>Bem vindos ao meu portifolio</h2>
+            <h2>Habilidades:</h2>
+            <ul id="section-habilidades-tecnologias">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JAVASCRIPT</li>
+                <li>REACT</li>
+                <li>JAVA</li>
+                <li>C#</li>
+                <li>NODE</li>
+            </ul>
+        </section>
+        
+        <section id="section-projetos">
+            <h2 class="typing">Projetos:</h2>
+            <div id="section-projetos-cards">
+                    <article class="card">
+                        <h2>API do Pokemon</h2>
+                        <p> Desenvolvimento de aplicação web para consumo de API pública, exibindo dados 
+    dinâmicos de Pokémon na interface.</p>
+                        <a href="https://github.com/Alexsandro15/Api-pokemon-js-puro" target="_blank">Ver no GitHub</a>
+                    </article>
+                    <article class="card">
+                        <h2>Agendamento de tarefas com C#</h2>
+                        <p>Desenvolvimento de API REST para gerenciamento de tarefas, com 
+    implementação de rotas e persistência de dados.</p>
+                        <a href="https://github.com/Alexsandro15/Sistema-de-Agendamento-de-Tarefas-com-Entity-Framework-Dio" target="_blank">Ver no GitHub</a>
+                    </article>
+                    <article class="card">
+                        <h2>Consultas no sql server</h2>
+                        <p>Projeto prático com foco em consultas SQL a partir de um banco de dados 
+    fornecido.</p>
+                        <a href="https://github.com/Alexsandro15/consultas-no-sql-server-diowex" target="_blank">Ver no GitHub</a>
+                    </article>
+                    <article class="card">
+                        <h2>Sistema de Petshop Web</h2>
+                        <p>Projeto em grupo de sistema web para petshop com funcionalidades de carrinho, cadastro e autenticação.</p>
+                        <a href="https://github.com/PessoaVictor/DesafioAula" target="_blank">Ver no GitHub</a>
+                    </article>
+                </div>
+        </section>
+        <section id="section-contato">
+            <h2>Contato:</h2>
+            <form name="contact" method="POST" data-netlify="true">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" class="form-input" name="nome"/>
+
+                <label for="email">E-mail:</label>
+                <input type="email" placeholder="email@email.com" id="email" class="form-input" name="email"/>
+
+                <label for="tel">Telefone:</label>
+                <input type="tel" placeholder="(xx)xxxx-xxxx" id="tel" class="form-input" name="tel">
+
+                <label for="msg">Mensagem:</label>
+                <textarea placeholder="Digite a sua mensagem..." id="msg" rows="10" class="form-input" name="mensagem"></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>Conheça mais sobre os meus projetos: <a href="https://www.linkedin.com/in/alexsandro-da-silva-barros/" target="_blank">Clique aqui!</a></p>
+    </footer>
+</body>
+</html>
