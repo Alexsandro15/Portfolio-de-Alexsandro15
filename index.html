@@ -40,13 +40,13 @@
             <div id="section-projetos-cards">
                     <article class="card">
                         <h2>API do Pokemon</h2>
-                        <p> Desenvolvimento de aplicação web para consumo de API pública, exibindo dados 
+                        <p> Aplicação web para consumo de API pública, exibindo dados 
     dinâmicos de Pokémon na interface.</p>
                         <a href="https://github.com/Alexsandro15/Api-pokemon-js-puro" target="_blank">Ver no GitHub</a>
                     </article>
                     <article class="card">
                         <h2>Agendamento de tarefas com C#</h2>
-                        <p>Desenvolvimento de API REST para gerenciamento de tarefas, com 
+                        <p> API REST para gerenciamento de tarefas, com 
     implementação de rotas e persistência de dados.</p>
                         <a href="https://github.com/Alexsandro15/Sistema-de-Agendamento-de-Tarefas-com-Entity-Framework-Dio" target="_blank">Ver no GitHub</a>
                     </article>
@@ -61,22 +61,30 @@
                         <p>Projeto em grupo de sistema web para petshop com funcionalidades de carrinho, cadastro e autenticação.</p>
                         <a href="https://github.com/PessoaVictor/DesafioAula" target="_blank">Ver no GitHub</a>
                     </article>
+                    <article class="card">
+                        <h2>Gerenciamento das vacinas</h2>
+                        <p>Projeto em grupo de sistema web para gestão de vacinas familiares com cadastro e controle de imunização.</p>
+                        <a href="https://github.com/welissontiago/Calendario_Vacina" target="_blank">Ver no GitHub</a>
+                    </article>
                 </div>
         </section>
         <section id="section-contato">
             <h2>Contato:</h2>
-            <form name="contact" method="POST" data-netlify="true">
+            <form name="contact" method="POST" data-netlify="true" action="./obrigado.html">
+
+                <input type="hidden" name="form-name" value="contact">
+
                 <label for="nome">Nome:</label>
-                <input type="text" id="nome" class="form-input" name="nome"/>
+                <input type="text" id="nome" class="form-input" name="nome" required/>
 
                 <label for="email">E-mail:</label>
-                <input type="email" placeholder="email@email.com" id="email" class="form-input" name="email"/>
+                <input type="email" placeholder="email@email.com" id="email" class="form-input" name="email" required/>
 
                 <label for="tel">Telefone:</label>
-                <input type="tel" placeholder="(xx)xxxx-xxxx" id="tel" class="form-input" name="tel">
+                <input type="tel" placeholder="(xx)xxxx-xxxx" id="tel" class="form-input" name="tel" required>
 
                 <label for="msg">Mensagem:</label>
-                <textarea placeholder="Digite a sua mensagem..." id="msg" rows="10" class="form-input" name="mensagem"></textarea>
+                <textarea placeholder="Digite a sua mensagem..." id="msg" rows="10" class="form-input" name="mensagem" required></textarea>
 
                 <button type="submit">Enviar</button>
             </form>
